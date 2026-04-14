@@ -1,0 +1,4 @@
+uiautomator2
+openai
+pillow
+python-dotenv
